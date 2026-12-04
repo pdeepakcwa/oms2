@@ -2451,7 +2451,7 @@
                     return `<div class="cal-chip ${overdue ? 'overdue' : ''} ${unv ? 'unverified' : ''}" title="${escapeHtml(it.title)} (${formatDateDDMMYYYY(it.dueDate)})" onclick="recordComplianceExtension('${escapeHtml(it.id)}')">${escapeHtml(it.category)}: ${escapeHtml(it.title)}</div>`;
                 }).join('');
                 return `<div class="cal-cell ${isToday ? 'today' : ''} ${!inMonth ? 'muted' : ''}">
-                    <div class="cal-date-num">${dateObj.getDate()} (${formatDateDDMMYYYY(iso).slice(0,5)})</div>
+                    <div class="cal-date-num">${dateObj.getDate()}</div>
                     ${chips}
                 </div>`;
             }).join('');
